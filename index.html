@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Attendance Tracker</h1>
+
+    <!-- Add Student -->
+    <div class="add-student">
+        <input id="studentName" type="text" placeholder="Enter student name">
+        <button onclick="addStudent()">Add Student</button>
+    </div>
+
+    <!-- Summary -->
+    <div class="summary">
+        <span id="presentCount">Present: 0</span>
+        <span id="absentCount">Absent: 0</span>
+        <span id="totalCount">Total: 0</span>
+    </div>
+
+    <!-- Reset Button -->
+    <button class="reset-btn" onclick="resetAttendance()">Reset Attendance</button>
+
+    <!-- Attendance Table -->
+    <table id="attendanceTable">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Student</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>Final Attendance List</h2>
+    <table id="finalTable">
+        <thead>
+            <tr>
+                <th>Student</th>
+                <th>Attendance</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
